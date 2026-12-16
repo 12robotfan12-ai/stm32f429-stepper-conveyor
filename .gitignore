@@ -1,0 +1,17 @@
+# Build outputs
+build_*/
+Build/
+*.elf
+*.hex
+*.bin
+*.o
+*.d
+*.lst
+*.map
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+~$*

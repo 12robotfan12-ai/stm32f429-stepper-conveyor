@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Видеодемонстрация — Шаговый привод конвейера (STM32F429ZI)</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      display: flex;
+      justify-content: center;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 960px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.35rem; }
+    p { margin: 0 0 16px; color: #8b949e; font-size: 0.95rem; }
+    video { width: 100%; max-height: 75vh; border-radius: 6px; background: #000; display: block; }
+    .links { margin-top: 14px; display: flex; gap: 16px; font-size: 0.9rem; }
+    a { color: #58a6ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Шаговый привод конвейера на STM32F429ZI</h1>
+    <p>Курсовая работа по ЦМПТ, вариант 13. Демонстрация работы установки и графиков в MCUViewer.</p>
+    <video controls preload="metadata" playsinline>
+      <source src="conveyor_demo.mp4" type="video/mp4" />
+      Ваш браузер не поддерживает воспроизведение MP4. <a href="conveyor_demo.mp4">Скачать видео</a>.
+    </video>
+    <div class="links">
+      <a href="https://github.com/12robotfan12-ai/stm32f429-stepper-conveyor">Вернуться в репозиторий</a>
+      <a href="conveyor_demo.mp4" download>Скачать MP4</a>
+    </div>
+  </main>
+</body>
+</html>
